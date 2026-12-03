@@ -12,7 +12,7 @@
 
 ## 📌 Dashboard Preview
 
-![Customer Churn Power BI Dashboard](Images/dashboard.png)
+![Customer Churn Power BI Dashboard](Images/dashboard.PNG)
 
 ---
 
