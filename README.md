@@ -49,17 +49,16 @@ I used SQL for business analysis, Python for exploratory data analysis, and Powe
 Customer-Churn-Retention-Analysis/
 │
 ├── Images/
-│   └── dashboard_overview.png
+│   └── dashboard.png
 │
 ├── SQL/
-│   ├── business_analysis.sql
 │   └── data_quality_checks.sql
 │
 ├── Python/
 │   └── customer_churn_analysis.py
 │
 ├── PowerBI/
-│   └── Customer_Churn_Dashboard.pbix
+│   └── telcochurn_dashboard.pbix
 │
 └── README.md
 ```
